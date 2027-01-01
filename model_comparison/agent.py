@@ -65,4 +65,4 @@ Be creative, varied, and thought-provoking.""",
 
 # For adk web, we'll use the factual agent as root_agent
 # Switch to creative_agent to test different behavior
-root_agent = creative_agent
+root_agent = factual_agent
